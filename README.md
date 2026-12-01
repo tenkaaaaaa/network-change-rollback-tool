@@ -131,10 +131,10 @@ On every push, GitHub calls a webhook and Jenkins runs the pipeline in the `Jenk
 
 | Member | Scrum role | Technical ownership |
 |---|---|---|
-| _Name_ | Scrum Leader | Webex integration (`webex_notifier.py`, `ci_notify.py`) |
-| _Name_ | Developer | NETCONF + changes (`netconf_client.py`, `changes.py`, `backup.py`) |
-| _Name_ | Recorder | Rollback engine (`engine.py`) |
-| _Name_ | QA / DevOps | Unit tests + Jenkins (`tests/`, `Jenkinsfile`) |
+| _Ysabella Agbanglo_ | Scrum Leader | Webex integration (`webex_notifier.py`, `ci_notify.py`) |
+| _Austin Cabel_ | Developer | NETCONF + changes (`netconf_client.py`, `changes.py`, `backup.py`) |
+| _Keeno Dela Pena_ | Recorder | Rollback engine (`engine.py`) |
+| _Luigi Alba_ | QA / DevOps | Unit tests + Jenkins (`tests/`, `Jenkinsfile`) |
 
 ## Limitations
 
