@@ -1,0 +1,15 @@
+# Start Jenkins:   docker compose up -d --build      (run inside this jenkins/ folder)
+# Open:            http://localhost:8080
+# First password:  docker compose exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+services:
+  jenkins:
+    build: .
+    container_name: rollback-jenkins
+    ports:
+      - "8080:8080"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+    restart: unless-stopped
+
+volumes:
+  jenkins_home:
